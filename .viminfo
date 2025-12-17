@@ -12,7 +12,7 @@
 ~H
 # Command Line History (newest to oldest):
 :wq!
-|2,0,1765981571,,"wq!"
+|2,0,1765981903,,"wq!"
 
 # Search String History (newest to oldest):
 
@@ -25,18 +25,26 @@
 # Registers:
 
 # File marks:
-'0  2  2  ~/file10
-|4,48,2,2,1765981571,"~/file10"
-'1  2  4  ~/.gitignore
-|4,49,2,4,1765964303,"~/.gitignore"
-'2  1  7  ~/.gitignore
-|4,50,1,7,1765963765,"~/.gitignore"
+'0  2  10  ~/file10
+|4,48,2,10,1765981903,"~/file10"
+'1  1  9  ~/file10
+|4,49,1,9,1765981571,"~/file10"
+'2  2  2  ~/file10
+|4,50,2,2,1765981571,"~/file10"
 '3  2  4  ~/.gitignore
-|4,51,2,4,1765963765,"~/.gitignore"
-'4  5  37  ~/file2/file4/file5/lipsa/test2
-|4,52,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+|4,51,2,4,1765964303,"~/.gitignore"
+'4  1  7  ~/.gitignore
+|4,52,1,7,1765963765,"~/.gitignore"
+'5  2  4  ~/.gitignore
+|4,53,2,4,1765963765,"~/.gitignore"
+'6  5  37  ~/file2/file4/file5/lipsa/test2
+|4,54,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
 
 # Jumplist (newest first):
+-'  2  10  ~/file10
+|4,39,2,10,1765981903,"~/file10"
+-'  1  9  ~/file10
+|4,39,1,9,1765981870,"~/file10"
 -'  2  2  ~/file10
 |4,39,2,2,1765981571,"~/file10"
 -'  1  0  ~/file10
@@ -45,6 +53,14 @@
 |4,39,2,4,1765964303,"~/.gitignore"
 -'  2  4  ~/.gitignore
 |4,39,2,4,1765964303,"~/.gitignore"
+-'  2  4  ~/.gitignore
+|4,39,2,4,1765964303,"~/.gitignore"
+-'  2  4  ~/.gitignore
+|4,39,2,4,1765964303,"~/.gitignore"
+-'  1  7  ~/.gitignore
+|4,39,1,7,1765964265,"~/.gitignore"
+-'  1  7  ~/.gitignore
+|4,39,1,7,1765964265,"~/.gitignore"
 -'  1  7  ~/.gitignore
 |4,39,1,7,1765964265,"~/.gitignore"
 -'  1  7  ~/.gitignore
@@ -53,6 +69,14 @@
 |4,39,2,4,1765963765,"~/.gitignore"
 -'  2  4  ~/.gitignore
 |4,39,2,4,1765963765,"~/.gitignore"
+-'  2  4  ~/.gitignore
+|4,39,2,4,1765963765,"~/.gitignore"
+-'  2  4  ~/.gitignore
+|4,39,2,4,1765963765,"~/.gitignore"
+-'  1  0  ~/.gitignore
+|4,39,1,0,1765963747,"~/.gitignore"
+-'  1  0  ~/.gitignore
+|4,39,1,0,1765963747,"~/.gitignore"
 -'  1  0  ~/.gitignore
 |4,39,1,0,1765963747,"~/.gitignore"
 -'  1  0  ~/.gitignore
@@ -73,6 +97,38 @@
 |4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
 -'  5  37  ~/file2/file4/file5/lipsa/test2
 |4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+-'  5  37  ~/file2/file4/file5/lipsa/test2
+|4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+-'  5  37  ~/file2/file4/file5/lipsa/test2
+|4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+-'  5  37  ~/file2/file4/file5/lipsa/test2
+|4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+-'  5  37  ~/file2/file4/file5/lipsa/test2
+|4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+-'  5  37  ~/file2/file4/file5/lipsa/test2
+|4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+-'  5  37  ~/file2/file4/file5/lipsa/test2
+|4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+-'  5  37  ~/file2/file4/file5/lipsa/test2
+|4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+-'  5  37  ~/file2/file4/file5/lipsa/test2
+|4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+-'  1  0  ~/file2/file4/file5/lipsa/test2
+|4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
+-'  1  0  ~/file2/file4/file5/lipsa/test2
+|4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
+-'  1  0  ~/file2/file4/file5/lipsa/test2
+|4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
+-'  1  0  ~/file2/file4/file5/lipsa/test2
+|4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
+-'  1  0  ~/file2/file4/file5/lipsa/test2
+|4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
+-'  1  0  ~/file2/file4/file5/lipsa/test2
+|4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
+-'  1  0  ~/file2/file4/file5/lipsa/test2
+|4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
+-'  1  0  ~/file2/file4/file5/lipsa/test2
+|4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
 -'  1  0  ~/file2/file4/file5/lipsa/test2
 |4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
 -'  1  0  ~/file2/file4/file5/lipsa/test2
@@ -93,11 +149,12 @@
 # History of marks within files (newest to oldest):
 
 > ~/file10
-	*	1765981565	0
-	"	2	2
-	^	2	3
-	.	2	2
-	+	2	2
+	*	1765981899	0
+	"	2	10
+	^	2	11
+	.	2	10
+	+	1	7
+	+	2	10
 
 > ~/.gitignore
 	*	1765964297	0
