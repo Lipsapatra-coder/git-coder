@@ -12,7 +12,7 @@
 ~H
 # Command Line History (newest to oldest):
 :wq!
-|2,0,1763908009,,"wq!"
+|2,0,1765963765,,"wq!"
 
 # Search String History (newest to oldest):
 
@@ -25,16 +25,33 @@
 # Registers:
 
 # File marks:
-'0  5  37  ~/file2/file4/file5/lipsa/test2
-|4,48,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
+'0  2  4  ~/.gitignore
+|4,48,2,4,1765963765,"~/.gitignore"
+'1  5  37  ~/file2/file4/file5/lipsa/test2
+|4,49,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
 
 # Jumplist (newest first):
+-'  2  4  ~/.gitignore
+|4,39,2,4,1765963765,"~/.gitignore"
+-'  1  0  ~/.gitignore
+|4,39,1,0,1765963747,"~/.gitignore"
+-'  5  37  ~/file2/file4/file5/lipsa/test2
+|4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
 -'  5  37  ~/file2/file4/file5/lipsa/test2
 |4,39,5,37,1763908009,"~/file2/file4/file5/lipsa/test2"
 -'  1  0  ~/file2/file4/file5/lipsa/test2
 |4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
+-'  1  0  ~/file2/file4/file5/lipsa/test2
+|4,39,1,0,1763907894,"~/file2/file4/file5/lipsa/test2"
 
 # History of marks within files (newest to oldest):
+
+> ~/.gitignore
+	*	1765963758	0
+	"	2	4
+	^	2	5
+	.	2	4
+	+	2	4
 
 > ~/file2/file4/file5/lipsa/test2
 	*	1763908000	0
