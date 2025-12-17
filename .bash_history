@@ -112,3 +112,9 @@ git add -A
 git commit -m "Banglore"
 git status
 git push
+touch file10
+git status
+git add .
+git commit -m "testing"
+git log --oneline
+git log
