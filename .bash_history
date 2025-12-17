@@ -80,3 +80,35 @@ sudo su -
 touch aws
 touch Dev
 cat 
+sudo yum install git -y
+git int
+git init
+git status
+git add -A
+git add python
+touch .gitignore
+touch file1
+touch file2
+git status
+git commit -m
+git commit -m "Meassage"
+vi .gitignore
+git status
+git add -A
+git commit -m "meassage"
+git status
+clear
+git status
+clear
+cat .gitignore
+touch lipsa
+touch rani
+git status
+touch patra
+git status
+vi .gitignore
+cat .gitignore
+git add -A
+git commit -m "Banglore"
+git status
+git push
